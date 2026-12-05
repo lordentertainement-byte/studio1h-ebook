@@ -4,7 +4,7 @@
  * On ne fait PAS confiance au "status" de l'adresse : on redemande
  * le vrai statut à FedaPay avec la clé secrète avant de livrer l'ebook.
  */
-const { CFG, fedapay, transaction, lienTelechargement, e, lienWhatsapp, pixelsAchat, page } = require('../lib/outils');
+const { CFG, fedapay, transaction, lienTelechargement, e, lienContact, pixelsAchat, page } = require('../lib/outils');
 
 module.exports = async (req, res) => {
   const id = parseInt(String((req.query && req.query.id) || ''), 10);
@@ -17,7 +17,7 @@ module.exports = async (req, res) => {
   const tx = transaction(await fedapay('GET', '/transactions/' + id));
   const statut = tx ? tx.status : null;
   const montant = tx ? Number(tx.amount) : 0;
-  const ws = (m) => e(lienWhatsapp(m));
+  const contact = (sujet) => '<a class="btn second" href="' + e(lienContact(sujet)) + '">Nous écrire : ' + e(CFG.contact) + '</a>';
 
   if (tx && statut === 'approved' && montant >= CFG.prix) {
     console.log('Vente approuvée', id, montant);
@@ -25,8 +25,8 @@ module.exports = async (req, res) => {
       '<h1>Paiement reçu. Bienvenue !</h1>'
       + '<p>Ton ebook est prêt. Télécharge-le maintenant et garde cette page dans tes favoris : tu peux y revenir pour retélécharger le PDF.</p>'
       + '<a class="btn" href="' + e(lienTelechargement(id)) + '">Télécharger mon ebook (PDF)</a>'
-      + '<a class="btn vert" href="' + ws("Bonjour, je viens d'acheter l'ebook (commande " + id + '). Je veux rejoindre le groupe des acheteurs.') + '">Rejoindre le groupe WhatsApp des acheteurs</a>'
-      + '<p class="petit">Numéro de commande : ' + id + '. Un souci ? Écris-nous sur WhatsApp avec ce numéro.</p>',
+      + (CFG.emailActif ? '<p>Tu reçois aussi l\'ebook par email dans quelques minutes (pense à regarder dans les spams).</p>' : '')
+      + '<p class="petit">Numéro de commande : ' + id + '. Une question ? Écris-nous à <a href="' + e(lienContact('Commande ' + id)) + '">' + e(CFG.contact) + '</a> avec ce numéro.</p>',
       pixelsAchat(montant, id));
   }
 
@@ -34,7 +34,7 @@ module.exports = async (req, res) => {
     return page(res, 200, 'Vérification en cours',
       '<h1>On vérifie ton paiement…</h1><p>La vérification avec FedaPay n\'a pas répondu. Attends quelques secondes puis actualise. Ton paiement n\'est pas perdu.</p>'
       + '<a class="btn" href="/merci?id=' + id + '">Actualiser</a>'
-      + '<a class="btn vert" href="' + ws("Bonjour, j'ai payé l'ebook (commande " + id + ') mais je ne le reçois pas.') + '">Écrire sur WhatsApp</a>'
+      + contact('Commande ' + id + " : paiement effectué, ebook non reçu")
       + '<p class="petit">Numéro de commande : ' + id + '</p>');
   }
 
@@ -47,5 +47,5 @@ module.exports = async (req, res) => {
   return page(res, 200, 'Paiement non abouti',
     "<h1>Le paiement n'a pas abouti</h1><p>Aucun montant n'a été validé. Tu peux réessayer, ou nous écrire si ton compte a été débité.</p>"
     + '<a class="btn" href="/#commander">Réessayer le paiement</a>'
-    + '<a class="btn vert" href="' + ws("Bonjour, mon paiement pour l'ebook n'a pas abouti (commande " + id + ').') + '">Écrire sur WhatsApp</a>');
+    + contact('Commande ' + id + ' : paiement non abouti'));
 };

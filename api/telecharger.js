@@ -3,7 +3,7 @@
  * Étape 3 : envoie le PDF uniquement si le lien est signé (délivré après
  * un paiement vérifié) et pas expiré. Le PDF est déchiffré à la volée.
  */
-const { CFG, signatureValide, lireEbook, e, lienWhatsapp, page } = require('../lib/outils');
+const { CFG, signatureValide, lireEbook, e, lienContact, page } = require('../lib/outils');
 
 module.exports = async (req, res) => {
   const q = req.query || {};
@@ -11,9 +11,9 @@ module.exports = async (req, res) => {
 
   if (!signatureValide(id, q.exp, q.t)) {
     return page(res, 403, 'Lien invalide ou expiré',
-      "<h1>Ce lien n'est plus valide</h1><p>Retourne sur ta page de confirmation pour obtenir un nouveau lien, ou écris-nous sur WhatsApp avec ton numéro de commande.</p>"
+      "<h1>Ce lien n'est plus valide</h1><p>Retourne sur ta page de confirmation pour obtenir un nouveau lien, ou écris-nous par email avec ton numéro de commande.</p>"
       + (/^\d+$/.test(id) ? '<a class="btn" href="/merci?id=' + id + '">Obtenir un nouveau lien</a>' : '')
-      + '<a class="btn vert" href="' + e(lienWhatsapp('Bonjour, mon lien de téléchargement ne marche pas.')) + '">Écrire sur WhatsApp</a>');
+      + '<a class="btn second" href="' + e(lienContact('Lien de téléchargement')) + '">Nous écrire : ' + e(CFG.contact) + '</a>');
   }
 
   let pdf;
@@ -22,8 +22,8 @@ module.exports = async (req, res) => {
   } catch (err) {
     console.error('Lecture de l’ebook impossible :', err.message);
     return page(res, 500, 'Fichier momentanément indisponible',
-      "<h1>Petit souci de notre côté</h1><p>Ton paiement est bien enregistré. Écris-nous sur WhatsApp avec ton numéro de commande (" + e(id) + ") et on t'envoie l'ebook tout de suite.</p>"
-      + '<a class="btn vert" href="' + e(lienWhatsapp('Bonjour, commande ' + id + " : je n'arrive pas à télécharger l'ebook.")) + '">Écrire sur WhatsApp</a>');
+      "<h1>Petit souci de notre côté</h1><p>Ton paiement est bien enregistré. Écris-nous par email avec ton numéro de commande (" + e(id) + ") et on t'envoie l'ebook tout de suite.</p>"
+      + '<a class="btn second" href="' + e(lienContact('Commande ' + id + ' : téléchargement impossible')) + '">Nous écrire : ' + e(CFG.contact) + '</a>');
   }
 
   console.log('Téléchargement', id);

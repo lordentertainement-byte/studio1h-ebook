@@ -3,7 +3,7 @@
  * Étape 1 du paiement : crée la transaction chez FedaPay
  * puis envoie le client sur la page de paiement sécurisée FedaPay.
  */
-const { CFG, fedapay, transaction, e, lienWhatsapp, page } = require('../lib/outils');
+const { CFG, fedapay, transaction, e, lienContact, page } = require('../lib/outils');
 
 module.exports = async (req, res) => {
   if (req.method !== 'POST') {
@@ -41,9 +41,9 @@ module.exports = async (req, res) => {
 
   if (!urlPaiement) {
     return page(res, 502, 'Paiement indisponible',
-      "<h1>Le paiement n'a pas pu démarrer</h1><p>Réessaie dans une minute. Si le problème continue, écris-nous sur WhatsApp et on t'aide tout de suite.</p>"
+      "<h1>Le paiement n'a pas pu démarrer</h1><p>Réessaie dans une minute. Si le problème continue, écris-nous par email et on t'aide tout de suite.</p>"
       + '<a class="btn" href="/#commander">Réessayer</a>'
-      + '<a class="btn vert" href="' + e(lienWhatsapp("Bonjour, je n'arrive pas à payer l'ebook sur le site.")) + '">Écrire sur WhatsApp</a>');
+      + '<a class="btn second" href="' + e(lienContact('Problème de paiement')) + '">Nous écrire : ' + e(CFG.contact) + '</a>');
   }
 
   console.log('Commande créée', tx.id, email);

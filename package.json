@@ -3,8 +3,13 @@
   "private": true,
   "description": "Page de vente de l'ebook « Ton Site Pro en 1 Heure avec l'IA », paiement FedaPay, hébergée sur Vercel",
   "license": "UNLICENSED",
-  "engines": { "node": "22.x" },
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "test": "node scripts/test-local.js"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.16"
   }
 }

@@ -519,8 +519,8 @@ input[type=range]{width:100%;accent-color:var(--safran);height:32px}
         <li><svg viewBox="0 0 24 24" fill="none" stroke="#FFB423" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg><span>L'ebook complet en PDF<small>7 chapitres, lisible sur téléphone</small></span></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="#FFB423" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg><span>25 prompts prêts à copier<small>Pour chaque nouveau site, toi ou tes clients</small></span></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="#FFB423" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg><span>La checklist de mise en ligne<small>Rien d'oublié le jour J</small></span></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="#FFB423" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg><span>Le groupe WhatsApp des acheteurs<small>Pose tes questions, montre ton site</small></span></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="#FFB423" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg><span>La garantie « site en ligne »<small>Pas en ligne en 7 jours ? Je t'aide personnellement.</small></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#FFB423" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg><span>L'ebook aussi envoyé par email<small>Retrouve-le à tout moment dans ta boîte de réception</small></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#FFB423" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg><span>La garantie « site en ligne »<small>Pas en ligne en 7 jours ? Je t'aide personnellement par email.</small></span></li>
       </ul>
     </div>
 
@@ -534,8 +534,7 @@ input[type=range]{width:100%;accent-color:var(--safran);height:32px}
       <div class="champs">
         <div class="champ"><label for="prenom">Prénom</label><input id="prenom" name="prenom" autocomplete="given-name" required maxlength="60"></div>
         <div class="champ"><label for="nom">Nom</label><input id="nom" name="nom" autocomplete="family-name" required maxlength="60"></div>
-        <div class="champ large"><label for="email">Email (pour ton reçu)</label><input id="email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="120"></div>
-        <div class="champ large"><label for="telephone">Numéro WhatsApp <span style="font-weight:400;color:var(--gris-2)">(facultatif, pour le groupe)</span></label><input id="telephone" name="telephone" type="tel" autocomplete="tel" inputmode="tel" placeholder="229 97 00 00 00" maxlength="20"></div>
+        <div class="champ large"><label for="email">Email (tu y recevras ton ebook)</label><input id="email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="120"></div>
       </div>
       <p id="form-erreur" role="alert" style="color:var(--rouge);font-size:14px;margin-top:12px" hidden></p>
       <button class="btn" type="submit" id="btn-payer"><span>Payer <span data-prix>2 900</span> FCFA et télécharger</span></button>
@@ -562,16 +561,16 @@ input[type=range]{width:100%;accent-color:var(--safran);height:32px}
   <div class="c">
     <div class="garantie revele">
       <svg viewBox="0 0 24 24" fill="none" stroke="#B86E00" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
-      <div><h3 style="font-size:26px">Ma garantie « site en ligne »</h3><p style="color:var(--gris);margin-top:8px;font-size:17px">Si tu suis la méthode et que ton site n'est pas en ligne en 7 jours, je t'aide personnellement sur WhatsApp jusqu'à ce qu'il le soit.</p></div>
+      <div><h3 style="font-size:26px">Ma garantie « site en ligne »</h3><p style="color:var(--gris);margin-top:8px;font-size:17px">Si tu suis la méthode et que ton site n'est pas en ligne en 7 jours, je t'aide personnellement par email jusqu'à ce qu'il le soit.</p></div>
     </div>
     <h2 style="text-align:center;margin-top:clamp(64px,8vw,100px)">Tes questions</h2>
     <div class="faq">
       <details><summary>Je suis nul en informatique. C'est vraiment pour moi ?</summary><p>Oui. Si tu sais utiliser WhatsApp et Facebook, tu sais suivre cette méthode. Tout est expliqué étape par étape, sans jargon.</p></details>
       <details><summary>Je peux le faire uniquement avec mon téléphone ?</summary><p>Oui, même si un ordinateur est plus confortable. Les outils présentés fonctionnent sur téléphone.</p></details>
       <details><summary>Y a-t-il d'autres frais ?</summary><p>L'ebook coûte <span data-prix>2 900</span> FCFA. Pour mettre ton propre site en ligne, tu paieras un nom de domaine et un hébergement : l'ebook t'explique comment payer le moins possible.</p></details>
-      <details><summary>Comment je reçois l'ebook ?</summary><p>Juste après le paiement, tu arrives sur une page avec ton bouton de téléchargement. Le PDF est à toi immédiatement.</p></details>
+      <details><summary>Comment je reçois l'ebook ?</summary><p>Juste après le paiement, tu arrives sur une page avec ton bouton de téléchargement, et tu le reçois aussi par email. Le PDF est à toi immédiatement.</p></details>
       <details><summary>Comment je paie ?</summary><p>Par Mobile Money ou carte bancaire, sur la page sécurisée de FedaPay. Tu valides avec ton code secret sur ton téléphone. Aucun compte à créer.</p></details>
-      <details><summary>J'ai payé mais je n'ai rien reçu, je fais comment ?</summary><p>Écris-nous sur WhatsApp avec ton numéro de commande : on vérifie et on t'envoie ton lien tout de suite.</p></details>
+      <details><summary>J'ai payé mais je n'ai rien reçu, je fais comment ?</summary><p>Regarde d'abord dans tes spams : l'ebook t'est aussi envoyé par email. Sinon, écris-nous à <a href="mailto:1haveciabook@gmail.com" data-mail>1haveciabook@gmail.com</a> avec ton numéro de commande : on vérifie et on t'envoie ton lien tout de suite.</p></details>
     </div>
   </div>
 </section>
@@ -585,7 +584,7 @@ input[type=range]{width:100%;accent-color:var(--safran);height:32px}
 <section class="sombre final">
   <div class="c">
     <h2>Dans une heure, tu pourrais avoir ton site.</h2>
-    <p class="lead" style="margin:18px auto 0">Ou continuer à envoyer les mêmes photos sur WhatsApp. À toi de choisir.</p>
+    <p class="lead" style="margin:18px auto 0">Ou continuer à envoyer les mêmes photos à chaque client. À toi de choisir.</p>
     <a class="btn" href="#commander"><span>Obtenir l'ebook à <span data-prix>2 900</span> FCFA</span></a>
   </div>
 </section>
@@ -601,14 +600,12 @@ input[type=range]{width:100%;accent-color:var(--safran);height:32px}
 .collant b{font:700 22px var(--titre);color:var(--safran)}
 .collant .barre{font-size:13px;margin-left:6px}
 .collant .btn{min-height:48px;font-size:16px;padding:0 18px;box-shadow:none}
-.wa{position:fixed;right:18px;bottom:18px;z-index:61;width:60px;height:60px;border-radius:50%;background:var(--vert-wa);display:grid;place-items:center;box-shadow:0 14px 30px -8px rgba(0,0,0,.45);transition:transform .2s}
-.wa:hover{transform:scale(1.06)}
-@media (max-width:860px){.collant{display:flex}.wa{bottom:96px}}
+@media (max-width:860px){.collant{display:flex}}
 </style>
 <footer class="pied">
   <div class="c">
     <span>© <span id="annee">2026</span> Studio 1H · Samuel Souza</span>
-    <span>Contact : <a href="#" data-wa="Bonjour, j'ai une question sur l'ebook">WhatsApp</a></span>
+    <span>Contact : <a href="mailto:1haveciabook@gmail.com" data-mail>1haveciabook@gmail.com</a></span>
   </div>
 </footer>
 
@@ -616,9 +613,6 @@ input[type=range]{width:100%;accent-color:var(--safran);height:32px}
   <span><b><span data-prix>2 900</span> F</b><span class="barre" data-prix-barre>15 000</span></span>
   <a class="btn" href="#commander">Obtenir l'ebook</a>
 </div>
-<a class="wa" href="#" data-wa="Bonjour, j'ai une question sur l'ebook" aria-label="Nous écrire sur WhatsApp">
-  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.4.7-2 1-2.3.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.4.2.5.3.1.2.1.7-.1 1.2z"/></svg>
-</a>
 
 <script>
 /* =====================================================================
@@ -629,7 +623,7 @@ var REGLAGES = {
   prix: 2900,
   prixBarre: 15000,
   finPromo: '2026-12-20T23:59:00',   // fin du prix de lancement (heure locale du visiteur)
-  whatsapp: '22900000000',           // ton numéro avec indicatif, sans + ni espaces
+  contactEmail: '1haveciabook@gmail.com', // adresse de contact affichée sur le site
   metaPixelId: '',                   // identifiant du Pixel Meta (Facebook), laisse vide si tu n'en as pas
   tiktokPixelId: ''                  // identifiant du Pixel TikTok, laisse vide si tu n'en as pas
 };
@@ -642,10 +636,10 @@ var REGLAGES = {
   document.querySelectorAll('[data-prix]').forEach(e => { e.textContent = fmt(REGLAGES.prix); });
   document.querySelectorAll('[data-prix-barre]').forEach(e => { e.textContent = fmt(REGLAGES.prixBarre); });
 
-  /* Liens WhatsApp */
-  document.querySelectorAll('[data-wa]').forEach(a => {
-    a.href = 'https://wa.me/' + REGLAGES.whatsapp + '?text=' + encodeURIComponent(a.dataset.wa);
-    a.target = '_blank'; a.rel = 'noopener';
+  /* Liens de contact par email */
+  document.querySelectorAll('[data-mail]').forEach(a => {
+    a.href = 'mailto:' + REGLAGES.contactEmail + '?subject=' + encodeURIComponent('Question sur l\'ebook');
+    a.textContent = REGLAGES.contactEmail;
   });
 
   /* Compte à rebours */
