@@ -30,9 +30,10 @@ Le prix, le numéro WhatsApp, la date de fin de promo et les pixels **affichés 
 
 ## Remplacer l'ebook
 
+`EBOOK_KEY` est enregistrée en mode « sensible » sur Vercel : elle n'est plus lisible. Pour changer d'ebook, génère une **nouvelle** clé (`node -e "console.log(require('crypto').randomBytes(32).toString('base64'))"`), chiffre le nouveau PDF avec elle, remplace `EBOOK_KEY` sur Vercel, puis pousse le fichier.
+
 ```bash
-# Avec la même clé EBOOK_KEY que sur Vercel
-EBOOK_KEY=... node -e "
+EBOOK_KEY=<nouvelle clé> node -e "
 const c=require('crypto'),fs=require('fs');const k=Buffer.from(process.env.EBOOK_KEY,'base64'),iv=c.randomBytes(12);
 const x=c.createCipheriv('aes-256-gcm',k,iv);const e=Buffer.concat([x.update(fs.readFileSync('ebook.pdf')),x.final()]);
 fs.writeFileSync('private/ebook.pdf.enc',Buffer.concat([iv,x.getAuthTag(),e]));"
