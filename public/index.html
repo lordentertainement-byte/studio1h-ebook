@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ton Site Pro en 1 Heure avec l'IA — l'ebook de Samuel Souza | Studio 1H</title>
+<meta name="description" content="Crée ton site professionnel en 1 heure avec l'intelligence artificielle, sans coder et sans payer un développeur. La méthode de Samuel Souza, 3 ans de sites créés avec l'IA. Paiement Mobile Money.">
+<meta name="theme-color" content="#0E1A3A">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="product">
+<meta property="og:title" content="Ton Site Pro en 1 Heure avec l'IA">
+<meta property="og:description" content="Sans coder. Sans payer un développeur. 2 900 FCFA au lieu de 15 000.">
+<meta property="og:image" content="https://studio1h-ebook.vercel.app/images/og-image.jpg">
+<meta property="og:url" content="https://studio1h-ebook.vercel.app/">
+<link rel="canonical" href="https://studio1h-ebook.vercel.app/">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Book","name":"Ton Site Pro en 1 Heure avec l'IA","bookFormat":"https://schema.org/EBook","inLanguage":"fr","author":{"@type":"Person","name":"Samuel Souza"},"publisher":{"@type":"Organization","name":"Studio 1H"},
+  "offers":{"@type":"Offer","price":"2900","priceCurrency":"XOF","availability":"https://schema.org/InStock"}},
+ {"@type":"FAQPage","mainEntity":[
+  {"@type":"Question","name":"Je suis nul en informatique. C'est vraiment pour moi ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Si tu sais utiliser WhatsApp et Facebook, tu sais suivre cette méthode, expliquée étape par étape."}},
+  {"@type":"Question","name":"Comment je reçois l'ebook ?","acceptedAnswer":{"@type":"Answer","text":"Juste après le paiement par Mobile Money ou carte, tu arrives sur une page avec ton bouton de téléchargement."}}]}
+]}
+</script>
+<style>
+/*
+  VOICE   : direct, chaleureux, confiant — un mentor qui montre, pas qui promet.
+  IDEA    : le chronomètre. Tout le site raconte « 60 minutes, montre en main ».
+  PICTURE : un téléphone où le visiteur voit SON site se construire en direct.
+  COLOUR  : bleu nuit (confiance) dominant, safran (énergie) en accent, sable en respiration.
+  TYPE    : Space Grotesk pour les titres et chiffres, Inter pour la lecture.
+*/
+:root{
+  --nuit:#0E1A3A;--nuit-2:#16244B;--nuit-3:#22325F;--safran:#FFB423;--safran-2:#FFC555;--safran-fonce:#B86E00;
+  --sable:#F6F4EF;--blanc:#FFFFFF;--encre:#0E1A3A;--gris:#4A5470;--gris-2:#6B7390;--ligne:#E6E1D6;--vert:#17914A;--vert-wa:#1FA855;--rouge:#D93B3B;
+  --titre:'Space Grotesk',system-ui,sans-serif;--texte:Inter,system-ui,sans-serif;
+  --r:22px;--ombre:0 30px 60px -30px rgba(14,26,58,.35);
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;font:16px/1.6 var(--texte);color:var(--encre);background:var(--sable);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--titre);line-height:1.05;letter-spacing:-.025em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,52px)}
+p{margin:0}
+.c{max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+.eyebrow{display:inline-block;font-size:14px;font-weight:700;color:var(--safran-fonce);margin-bottom:14px}
+.sombre .eyebrow{color:var(--safran)}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--gris);max-width:640px;margin-top:16px}
+.sombre{background:var(--nuit);color:#fff}
+.sombre .lead{color:#C9D0E3}
+section{padding:clamp(64px,9vw,120px) 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;border-radius:999px;border:0;background:var(--safran);color:var(--nuit);font:700 18px/1 var(--texte);text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;box-shadow:0 14px 30px -12px rgba(255,180,35,.8)}
+.btn:hover{background:var(--safran-2);transform:translateY(-2px)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--safran);outline-offset:3px}
+.btn-fantome{background:transparent;box-shadow:none;border:1.5px solid rgba(255,255,255,.3);color:#fff}
+.btn-fantome:hover{background:rgba(255,255,255,.08)}
+.fl{width:20px;height:20px;flex:none}
+.barre{text-decoration:line-through;color:var(--gris-2)}
+.revele{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.revele.vu{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.revele{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- ============ EN-TÊTE ============ -->
+<style>
+.entete{position:sticky;top:0;z-index:50;background:rgba(14,26,58,.9);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);color:#fff;border-bottom:1px solid rgba(255,255,255,.06)}
+.entete .c{display:flex;align-items:center;gap:24px;height:68px}
+.marque{display:flex;align-items:center;gap:10px;font:700 20px var(--titre);text-decoration:none;margin-right:auto}
+.marque b{color:var(--safran)}
+.nav{display:flex;gap:26px;font-size:15px;font-weight:500}
+.nav a{text-decoration:none;color:#C9D0E3}.nav a:hover{color:#fff}
+.entete .btn{min-height:44px;padding:0 20px;font-size:15px;box-shadow:none}
+@media (max-width:860px){.nav{display:none}}
+</style>
+<header class="entete">
+  <div class="c">
+    <a class="marque" href="#" aria-label="Studio 1H, accueil">
+      <svg width="34" height="34" viewBox="0 0 120 120" aria-hidden="true"><rect width="120" height="120" rx="30" fill="#FFB423"/><text x="58" y="80" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="58" fill="#0E1A3A">1H</text><path d="M96 14C97.2 22.8 97.2 22.8 106 24 97.2 25.2 97.2 25.2 96 34 94.8 25.2 94.8 25.2 86 24 94.8 22.8 94.8 22.8 96 14Z" fill="#0E1A3A"/></svg>
+      Studio <b>1H</b>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#demo">Démo</a><a href="#methode">La méthode</a><a href="#contenu">Le contenu</a><a href="#auteur">L'auteur</a><a href="#faq">Questions</a>
+    </nav>
+    <a class="btn" href="#commander">Obtenir l'ebook</a>
+  </div>
+</header>
+
+<main>
+<!-- ============ HÉROS + DÉMO ============ -->
+<style>
+.heros{position:relative;overflow:hidden;padding:clamp(48px,7vw,96px) 0 clamp(56px,8vw,110px)}
+.heros::before{content:"";position:absolute;inset:auto -20% -40% 30%;height:900px;background:radial-gradient(closest-side,rgba(255,180,35,.22),transparent);pointer-events:none}
+.heros .c{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,72px);align-items:center}
+.pastille{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 10px;border-radius:999px;background:rgba(255,180,35,.12);border:1px solid rgba(255,180,35,.35);color:var(--safran);font-size:14px;font-weight:700}
+.pastille i{width:8px;height:8px;border-radius:50%;background:var(--safran);box-shadow:0 0 0 0 rgba(255,180,35,.7);animation:pouls 1.8s infinite}
+@keyframes pouls{70%{box-shadow:0 0 0 10px rgba(255,180,35,0)}100%{box-shadow:0 0 0 0 rgba(255,180,35,0)}}
+.heros h1{font-size:clamp(46px,6.6vw,88px);margin:22px 0 22px}
+.heros h1 em{font-style:normal;color:var(--safran)}
+.heros .lead{color:#C9D0E3;font-size:clamp(18px,1.7vw,21px)}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:32px}
+.prix-mini{display:flex;flex-direction:column;line-height:1.2}
+.prix-mini b{font:700 26px var(--titre);color:#fff}
+.prix-mini>span{font-size:14px;color:#9AA4C0}
+.confiance{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;font-size:14px;color:#C9D0E3}
+.confiance span{display:flex;align-items:center;gap:8px}
+.confiance svg{width:18px;height:18px;flex:none}
+
+/* Démo */
+.demo{position:relative;display:grid;justify-items:center}
+.panneau{width:min(100%,420px);background:var(--nuit-2);border:1px solid var(--nuit-3);border-radius:20px;padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:22px;position:relative;z-index:3}
+.panneau label{grid-column:1/-1;font-size:13px;font-weight:600;color:#C9D0E3}
+.panneau input,.panneau select{width:100%;height:48px;border-radius:12px;border:1px solid var(--nuit-3);background:var(--nuit);color:#fff;font:500 16px var(--texte);padding:0 14px}
+.panneau input{grid-column:1/-1}
+.panneau .btn{min-height:48px;font-size:16px;padding:0 16px;box-shadow:none}
+.tel{width:300px;height:600px;border-radius:46px;background:#060C20;padding:12px;border:1px solid #2C3B68;box-shadow:0 50px 90px -30px rgba(0,0,0,.75),inset 0 0 0 2px #1B2850;position:relative}
+.tel::before{content:"";position:absolute;top:22px;left:50%;width:90px;height:24px;border-radius:12px;background:#060C20;transform:translateX(-50%);z-index:3}
+.ecran{height:100%;border-radius:36px;overflow:hidden;background:#FFF8EE;position:relative}
+.squelette{position:absolute;inset:0;padding:56px 16px 16px;display:grid;gap:12px;align-content:start;background:#F3F1EC;opacity:0;transition:opacity .3s;z-index:2}
+.squelette i{display:block;border-radius:12px;background:linear-gradient(90deg,#E7E3DA 25%,#F6F4EF 50%,#E7E3DA 75%);background-size:200% 100%;animation:brille 1.1s infinite linear}
+@keyframes brille{to{background-position:-200% 0}}
+.ecran.charge .squelette{opacity:1}
+.site{height:100%;display:flex;flex-direction:column;color:#241A12;transition:opacity .4s}
+.site-haut{display:flex;justify-content:space-between;align-items:center;padding:52px 18px 12px}
+.site-nom{font:700 19px var(--titre);color:var(--c1)}
+.site-menu{width:22px;height:14px;background:linear-gradient(#241A12 0 3px,transparent 3px 5.5px,#241A12 5.5px 8.5px,transparent 8.5px 11px,#241A12 11px)}
+.site-hero{margin:0 12px;border-radius:20px;padding:18px;min-height:170px;color:#fff;background:linear-gradient(140deg,var(--c1),var(--c2));position:relative;overflow:hidden}
+.site-hero::after{content:"";position:absolute;right:-34px;bottom:-34px;width:150px;height:150px;border-radius:50%;background:var(--motif);box-shadow:0 0 0 12px rgba(255,255,255,.25)}
+.site-hero h3{font-size:24px;max-width:160px;position:relative;z-index:1}
+.site-hero span{display:inline-block;margin-top:12px;background:#fff;color:var(--c1);font-size:12px;font-weight:700;padding:7px 12px;border-radius:999px;position:relative;z-index:1}
+.site-titre{font:700 16px var(--titre);padding:16px 16px 8px}
+.site-produits{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 12px}
+.produit{background:#fff;border-radius:14px;padding:8px;font-size:12px;font-weight:700;display:grid;gap:4px}
+.produit i{height:74px;border-radius:10px;background:var(--motif)}
+.produit em{font-style:normal;color:var(--c1)}
+.site-wa{margin:auto 12px 16px;height:48px;border-radius:24px;background:var(--vert-wa);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;gap:8px}
+.chrono{position:absolute;top:172px;left:max(0px,calc(50% - 230px));z-index:4;background:var(--safran);color:var(--nuit);border-radius:16px;padding:10px 16px;font:700 26px var(--titre);display:flex;gap:8px;align-items:center;transform:rotate(-5deg);box-shadow:0 18px 36px -12px rgba(0,0,0,.6)}
+.bulle{position:absolute;z-index:4;width:230px;background:#fff;color:var(--nuit);border-radius:16px;padding:12px 14px;display:flex;gap:12px;align-items:center;box-shadow:0 24px 44px -16px rgba(0,0,0,.6);opacity:0;transform:translateY(12px) scale(.96);transition:all .5s cubic-bezier(.2,.8,.2,1)}
+.bulle.on{opacity:1;transform:none}
+.bulle b{display:block;font-size:13px}.bulle small{font-size:12px;color:var(--gris)}
+.bulle .ic{width:36px;height:36px;border-radius:11px;flex:none;display:grid;place-items:center}
+.b-cmd{right:max(0px,calc(50% - 250px));top:380px}
+.b-pay{left:max(0px,calc(50% - 250px));top:520px}
+@media (max-width:960px){.heros .c{grid-template-columns:1fr}.demo{margin-top:8px}}
+@media (max-width:520px){.tel{width:270px;height:550px}.chrono{font-size:20px;top:150px}.bulle{width:auto;max-width:250px;padding:10px 12px}.bulle small{white-space:nowrap;font-size:11px}.b-cmd{top:400px}.b-pay{top:520px}}
+</style>
+<div class="heros sombre">
+  <div class="c">
+    <div>
+      <span class="pastille"><i></i>Prix de lancement : -80 %</span>
+      <h1>Ton site pro en <em>1&nbsp;heure</em> avec l'IA.</h1>
+      <p class="lead">Sans coder. Sans payer un développeur 300 000 FCFA. La méthode exacte qui m'a permis de bâtir une activité de plus de 10 millions de FCFA en créant des sites avec l'IA.</p>
+      <div class="ctas">
+        <a class="btn" href="#commander">Je veux l'ebook <svg class="fl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <div class="prix-mini"><b><span data-prix>2 900</span> FCFA</b><span>au lieu de <span class="barre" data-prix-barre>15 000</span> FCFA</span></div>
+      </div>
+      <div class="confiance">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="#FFB423" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Paiement sécurisé FedaPay</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="#FFB423" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Téléchargement immédiat</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="#FFB423" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>Mobile Money accepté</span>
+      </div>
+    </div>
+
+    <div class="demo" id="demo">
+      <form class="panneau" id="demo-form" aria-label="Essaie la démo">
+        <label for="demo-nom">Essaie : tape le nom de ton business</label>
+        <input id="demo-nom" maxlength="22" value="Chez Awa" autocomplete="off">
+        <select id="demo-type" aria-label="Type d'activité">
+          <option value="resto">Restaurant</option>
+          <option value="mode">Boutique de mode</option>
+          <option value="beaute">Salon de beauté</option>
+          <option value="service">Artisan, services</option>
+        </select>
+        <button class="btn" type="submit">Voir mon site</button>
+      </form>
+      <div class="chrono" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0E1A3A" stroke-width="2.5" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg><span id="chrono">52:14</span></div>
+      <div class="tel">
+        <div class="ecran" id="ecran" aria-live="polite">
+          <div class="squelette" aria-hidden="true"><i style="height:18px;width:50%"></i><i style="height:150px"></i><i style="height:16px;width:40%"></i><i style="height:110px"></i><i style="height:44px;margin-top:20px"></i></div>
+          <div class="site" id="site">
+            <div class="site-haut"><span class="site-nom" id="site-nom">Chez Awa</span><span class="site-menu" aria-hidden="true"></span></div>
+            <div class="site-hero"><h3 id="site-slogan">Le vrai goût de chez nous</h3><span id="site-cta">Voir le menu</span></div>
+            <div class="site-titre" id="site-titre">Nos plats</div>
+            <div class="site-produits" id="site-produits"></div>
+            <div class="site-wa"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Commander sur WhatsApp</div>
+          </div>
+        </div>
+      </div>
+      <div class="bulle b-cmd" id="b-cmd"><span class="ic" style="background:#1FA855"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></span><span><b>Nouvelle commande</b><small id="b-cmd-txt">« 3 garba pour midi svp »</small></span></div>
+      <div class="bulle b-pay" id="b-pay"><span class="ic" style="background:#FFB423"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E1A3A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg></span><span><b>Paiement reçu</b><small id="b-pay-txt">Mobile Money · 4 500 F</small></span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ COMPTE À REBOURS ============ -->
+<style>
+.rebours{background:var(--safran);color:var(--nuit)}
+.rebours .c{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 22px;padding-top:14px;padding-bottom:14px;font-weight:700;text-align:center}
+.cases{display:flex;gap:8px}
+.cases div{background:var(--nuit);color:#fff;border-radius:12px;padding:6px 10px;min-width:60px;font:700 22px/1.1 var(--titre)}
+.cases small{display:block;font:600 10px var(--texte);color:#C9D0E3}
+</style>
+<div class="rebours" id="rebours" hidden>
+  <div class="c">
+    <span>Le prix de lancement à <span data-prix>2 900</span> FCFA se termine dans</span>
+    <div class="cases" role="timer" aria-live="off">
+      <div><span id="cj">00</span><small>jours</small></div><div><span id="ch">00</span><small>heures</small></div><div><span id="cm">00</span><small>min</small></div><div><span id="cs">00</span><small>sec</small></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ CHIFFRES ============ -->
+<style>
+.chiffres{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;background:#fff;border-bottom:1px solid var(--ligne)}
+.chiffres div{padding:30px 20px;text-align:center;border-right:1px solid var(--ligne)}
+.chiffres div:last-child{border-right:0}
+.chiffres b{display:block;font:700 clamp(30px,3.6vw,44px)/1 var(--titre)}
+.chiffres span{font-size:14px;color:var(--gris)}
+@media (max-width:700px){.chiffres{grid-template-columns:1fr 1fr}.chiffres div:nth-child(2){border-right:0}.chiffres div:nth-child(-n+2){border-bottom:1px solid var(--ligne)}}
+</style>
+<div class="chiffres">
+  <div><b>60 min</b><span>pour un site en ligne</span></div>
+  <div><b>3 ans</b><span>de sites créés avec l'IA</span></div>
+  <div><b>10 M</b><span>FCFA de chiffre d'affaires</span></div>
+  <div><b>25</b><span>prompts prêts à copier</span></div>
+</div>
+
+<!-- ============ COMPARATIF ============ -->
+<style>
+.comparatif{margin-top:48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.option{background:#fff;border:1px solid var(--ligne);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;gap:14px}
+.option h3{font-size:22px}
+.option .montant{font:700 34px var(--titre)}
+.option ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:15px;color:var(--gris)}
+.option li{display:flex;gap:10px}
+.option li svg{width:18px;height:18px;flex:none;margin-top:3px}
+.option.star{background:var(--nuit);color:#fff;border-color:var(--nuit);transform:translateY(-12px);box-shadow:var(--ombre);position:relative}
+.option.star ul{color:#DDE2EF}
+.option.star .montant{color:var(--safran)}
+.ruban{position:absolute;top:-14px;left:28px;background:var(--safran);color:var(--nuit);font-size:13px;font-weight:700;border-radius:999px;padding:6px 14px}
+.note{font-size:13px;color:var(--gris-2);margin-top:20px}
+@media (max-width:860px){.comparatif{grid-template-columns:1fr}.option.star{transform:none;order:-1}}
+</style>
+<section>
+  <div class="c">
+    <span class="eyebrow">Fais le calcul</span>
+    <h2>Trois façons d'avoir ton site.<br>Une seule à 2 900 FCFA.</h2>
+    <div class="comparatif">
+      <div class="option revele">
+        <h3>Un développeur</h3><div class="montant">300 000 F+</div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#D93B3B" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>2 à 4 semaines d'attente</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#D93B3B" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Tu dépends de lui pour chaque modification</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#D93B3B" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Tu n'apprends rien</li>
+        </ul>
+      </div>
+      <div class="option star revele">
+        <span class="ruban">Le plus malin</span>
+        <h3>Toi, avec l'ebook</h3><div class="montant"><span data-prix>2 900</span> F</div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#FFB423" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg>Ton site en ligne en 1 heure</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#FFB423" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg>Tu le modifies toi-même quand tu veux</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#FFB423" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg>Une compétence que tu peux revendre</li>
+        </ul>
+      </div>
+      <div class="option revele">
+        <h3>Une agence</h3><div class="montant">500 000 F+</div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#D93B3B" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Devis, réunions, allers-retours</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#D93B3B" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Abonnement d'entretien obligatoire</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#D93B3B" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Hors budget pour un petit commerce</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">Prix développeur et agence : ordres de grandeur constatés pour un site vitrine en Afrique de l'Ouest. Le nom de domaine et l'hébergement restent à payer dans tous les cas.</p>
+  </div>
+</section>
+
+<!-- ============ MÉTHODE ============ -->
+<style>
+.frise{margin-top:52px;position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.frise::before{content:"";position:absolute;left:0;right:0;top:27px;height:4px;border-radius:2px;background:var(--nuit-3)}
+.frise::after{content:"";position:absolute;left:0;top:27px;height:4px;border-radius:2px;width:0;background:linear-gradient(90deg,var(--safran),#FF8A3D);transition:width 2.6s cubic-bezier(.3,.6,.2,1)}
+.frise.vu::after{width:100%}
+.etape{position:relative;padding-top:58px}
+.etape::before{content:attr(data-n);position:absolute;top:0;left:0;width:58px;height:58px;border-radius:50%;background:var(--nuit);border:4px solid var(--nuit-3);display:grid;place-items:center;font:700 18px var(--titre);color:var(--safran);z-index:1}
+.etape .min{display:block;font:700 15px var(--titre);color:var(--safran);margin-top:18px}
+.etape h3{font-size:20px;margin:6px 0}
+.etape p{font-size:15px;color:#C9D0E3}
+@media (max-width:900px){.frise{grid-template-columns:1fr 1fr;row-gap:28px}.frise::before,.frise::after{display:none}}
+@media (max-width:480px){.frise{grid-template-columns:1fr}}
+</style>
+<section class="sombre" id="methode">
+  <div class="c">
+    <span class="eyebrow">La méthode 60 minutes</span>
+    <h2>Lance le chrono.<br>Ton site est en ligne avant la sonnerie.</h2>
+    <div class="frise" id="frise">
+      <div class="etape" data-n="1"><span class="min">0 → 10 min</span><h3>Préparer</h3><p>Ta fiche business, tes photos, ton nom de domaine.</p></div>
+      <div class="etape" data-n="2"><span class="min">10 → 20</span><h3>Générer</h3><p>L'IA construit la première version complète.</p></div>
+      <div class="etape" data-n="3"><span class="min">20 → 35</span><h3>Personnaliser</h3><p>Tes textes, tes photos, tes prix.</p></div>
+      <div class="etape" data-n="4"><span class="min">35 → 42</span><h3>Habiller</h3><p>Logo, couleurs, polices.</p></div>
+      <div class="etape" data-n="5"><span class="min">42 → 50</span><h3>Connecter</h3><p>WhatsApp, Mobile Money, Google Maps.</p></div>
+      <div class="etape" data-n="6"><span class="min">50 → 60</span><h3>Publier</h3><p>Test sur téléphone. En ligne.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTENU ============ -->
+<style>
+.contenu{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,5vw,72px);align-items:start;margin-top:48px}
+.livre-zone{position:sticky;top:110px;perspective:1600px;display:grid;justify-items:center;gap:26px}
+.livre{width:270px;height:390px;position:relative;transform-style:preserve-3d;transform:rotateY(-26deg) rotateX(5deg);animation:flotte 7s ease-in-out infinite}
+@keyframes flotte{50%{transform:rotateY(-18deg) rotateX(3deg) translateY(-14px)}}
+.couv{position:absolute;inset:0;border-radius:4px 16px 16px 4px;background:var(--nuit);color:#fff;padding:26px 22px;display:flex;flex-direction:column;gap:12px;transform:translateZ(20px);box-shadow:34px 34px 60px -24px rgba(14,26,58,.55),inset 6px 0 0 rgba(255,255,255,.06)}
+.couv .t{font:700 36px/1 var(--titre);letter-spacing:-.02em}
+.couv .t em{font-style:normal;color:var(--safran)}
+.couv small{font-size:11px;font-weight:700;color:#C9D0E3}
+.couv .a{margin-top:auto;font-size:13px;color:#DDE2EF}
+.couv .ch{background:var(--safran);color:var(--nuit);font:700 18px var(--titre);border-radius:999px;padding:5px 12px;width:fit-content}
+.tranche{position:absolute;top:0;left:0;width:40px;height:100%;background:#08112B;transform-origin:left;transform:rotateY(-90deg) translateX(-20px) translateZ(0)}
+.pages{position:absolute;top:6px;bottom:6px;right:-2px;width:38px;transform-origin:right;transform:rotateY(90deg) translateZ(18px);background:repeating-linear-gradient(90deg,#fff 0 2px,#E9E4D8 2px 3px)}
+.accordeon details{background:#fff;border:1px solid var(--ligne);border-radius:18px;margin-bottom:10px;transition:box-shadow .2s}
+.accordeon details[open]{box-shadow:var(--ombre)}
+.accordeon summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:18px;padding:18px 22px;min-height:64px}
+.accordeon summary::-webkit-details-marker{display:none}
+.accordeon .n{font:700 22px var(--titre);color:var(--safran-fonce);width:34px;flex:none}
+.accordeon h3{font-size:19px;flex:1}
+.accordeon .plus{width:28px;height:28px;border-radius:50%;background:var(--sable);display:grid;place-items:center;flex:none;transition:transform .25s}
+.accordeon details[open] .plus{transform:rotate(45deg)}
+.accordeon .corps{padding:0 22px 20px 74px;color:var(--gris);font-size:15px}
+.accordeon .corps ul{margin:8px 0 0;padding-left:18px}
+@media (max-width:900px){.contenu{grid-template-columns:1fr}.livre-zone{position:static}.accordeon .corps{padding-left:22px}}
+</style>
+<section id="contenu">
+  <div class="c">
+    <span class="eyebrow">Dans l'ebook</span>
+    <h2>Tout ce qu'il faut.<br>Rien de superflu.</h2>
+    <div class="contenu">
+      <div class="livre-zone" aria-hidden="true">
+        <div class="livre">
+          <div class="tranche"></div><div class="pages"></div>
+          <div class="couv">
+            <small>STUDIO 1H · GUIDE PRATIQUE</small>
+            <span class="t">Ton site pro en <em>1 heure</em> avec l'IA</span>
+            <span class="ch">60:00</span>
+            <span class="a">Samuel Souza</span>
+          </div>
+        </div>
+      </div>
+      <div class="accordeon">
+        <details open><summary><span class="n">01</span><h3>Un site expliqué simplement</h3><span class="plus" aria-hidden="true">+</span></summary><div class="corps">Domaine, hébergement, pages : tout comprendre en 5 minutes, avec l'image de la boutique. Les 4 types de sites que tu peux faire en une heure, et les 3 règles d'un site qui vend.</div></details>
+        <details><summary><span class="n">02</span><h3>Les bons outils IA</h3><span class="plus" aria-hidden="true">+</span></summary><div class="corps">Les 3 seuls outils dont tu as besoin, celui que je recommande pour débuter, et comment les payer depuis l'Afrique sans carte bancaire classique.</div></details>
+        <details><summary><span class="n">03</span><h3>La préparation en 10 minutes</h3><span class="plus" aria-hidden="true">+</span></summary><div class="corps">La fiche business qui fait faire 80 % du travail à l'IA, tes photos au téléphone, et le choix d'un nom de domaine qui se retient.</div></details>
+        <details><summary><span class="n">04</span><h3>La méthode 60 minutes</h3><span class="plus" aria-hidden="true">+</span></summary><div class="corps">Minute par minute, avec les prompts exacts à copier-coller :<ul><li>la description qui génère un bon site du premier coup</li><li>le titre d'accueil qui donne envie d'écrire</li><li>la checklist du test sur téléphone</li></ul></div></details>
+        <details><summary><span class="n">05</span><h3>WhatsApp, Mobile Money, Google</h3><span class="plus" aria-hidden="true">+</span></summary><div class="corps">Le lien WhatsApp avec message pré-écrit, les 3 façons d'encaisser par Mobile Money, et comment apparaître sur Google Maps gratuitement.</div></details>
+        <details><summary><span class="n">06</span><h3>Les 10 erreurs qui tuent un site</h3><span class="plus" aria-hidden="true">+</span></summary><div class="corps">Celles que je vois chez les débutants comme chez les agences, et la correction de chacune en quelques minutes.</div></details>
+        <details><summary><span class="n">07</span><h3>Vendre des sites et en vivre</h3><span class="plus" aria-hidden="true">+</span></summary><div class="corps">Mes tarifs, la technique de la maquette envoyée avant le premier contact, le message de prospection WhatsApp et le processus de livraison pour être payé.</div></details>
+        <details><summary><span class="n">+</span><h3>Bonus : 25 prompts et la checklist finale</h3><span class="plus" aria-hidden="true">+</span></summary><div class="corps">Stratégie, textes, Google, design, réseaux sociaux et vente : 25 prompts prêts à copier pour chaque nouveau site.</div></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SIMULATEUR ============ -->
+<style>
+.simu{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);align-items:center;margin-top:44px}
+.reglages{display:grid;gap:26px}
+.reglage label{display:flex;justify-content:space-between;font-weight:600;margin-bottom:10px}
+.reglage output{font:700 18px var(--titre);color:var(--safran)}
+input[type=range]{width:100%;accent-color:var(--safran);height:32px}
+.segm{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.segm button{min-height:48px;border-radius:12px;border:1px solid var(--nuit-3);background:var(--nuit-2);color:#DDE2EF;font:600 15px var(--texte);cursor:pointer}
+.segm button[aria-pressed=true]{background:var(--safran);border-color:var(--safran);color:var(--nuit)}
+.resultat{background:var(--nuit-2);border:1px solid var(--nuit-3);border-radius:28px;padding:clamp(24px,4vw,40px)}
+.resultat small{color:#C9D0E3;font-size:15px}
+.resultat .gros{display:block;font:700 clamp(44px,6vw,72px)/1 var(--titre);color:var(--safran);margin:10px 0 4px;white-space:nowrap}
+.barres{display:grid;gap:10px;margin-top:24px}
+.barres div{display:grid;grid-template-columns:120px 1fr auto;gap:12px;align-items:center;font-size:14px;color:#C9D0E3}
+.barres i{display:block;height:12px;border-radius:6px;background:var(--safran);transition:width .5s}
+.barres i.b2{background:#FF8A3D}
+.barres b{color:#fff;font-weight:600;white-space:nowrap}
+@media (max-width:860px){.simu{grid-template-columns:1fr}}
+@media (max-width:420px){.barres div{grid-template-columns:90px 1fr auto}}
+</style>
+<section class="sombre" id="simulateur">
+  <div class="c">
+    <span class="eyebrow">Et si tu en faisais un métier ?</span>
+    <h2>Simule ce que tes sites peuvent te rapporter.</h2>
+    <p class="lead">Le chapitre 7 t'apprend à vendre des sites aux commerces autour de toi. Joue avec les réglages.</p>
+    <div class="simu">
+      <div class="reglages">
+        <div class="reglage"><label for="nb">Sites vendus par mois <output id="nb-out" for="nb">2</output></label><input type="range" id="nb" min="1" max="10" value="2"></div>
+        <div class="reglage"><span style="display:block;font-weight:600;margin-bottom:10px">Type de site vendu</span>
+          <div class="segm" id="segm">
+            <button type="button" data-prix-site="75000" aria-pressed="false">Page express</button>
+            <button type="button" data-prix-site="150000" aria-pressed="true">Vitrine</button>
+            <button type="button" data-prix-site="250000" aria-pressed="false">Vitrine+</button>
+          </div>
+        </div>
+        <div class="reglage"><label for="ent">Clients en entretien mensuel <output id="ent-out" for="ent">3</output></label><input type="range" id="ent" min="0" max="30" value="3"></div>
+      </div>
+      <div class="resultat" aria-live="polite">
+        <small>Revenu mensuel estimé</small>
+        <span class="gros" id="total">360 000 F</span>
+        <small>Simulation indicative, pas une promesse : tes résultats dépendent de ton travail de prospection.</small>
+        <div class="barres">
+          <div><span>Sites</span><i id="bar-sites" style="width:80%"></i><b id="val-sites">300 000 F</b></div>
+          <div><span>Entretien</span><i class="b2" id="bar-ent" style="width:16%"></i><b id="val-ent">60 000 F</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AUTEUR ============ -->
+<style>
+.auteur{display:grid;grid-template-columns:380px 1fr;gap:clamp(32px,6vw,80px);align-items:center}
+.portrait{border-radius:32px;overflow:hidden;aspect-ratio:4/5;box-shadow:var(--ombre);position:relative}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.signature{position:absolute;left:16px;bottom:16px;background:rgba(14,26,58,.88);color:#fff;border-radius:14px;padding:10px 14px;backdrop-filter:blur(8px)}
+.signature b{display:block;font:700 18px var(--titre)}.signature span{font-size:13px;color:#C9D0E3}
+.auteur blockquote{margin:24px 0 0;font:500 clamp(20px,2vw,24px)/1.45 var(--texte);border-left:0;padding:0}
+.auteur .texte{color:var(--gris);font-size:17px;margin-top:20px;display:grid;gap:14px}
+@media (max-width:860px){.auteur{grid-template-columns:1fr}.portrait{max-width:360px}}
+</style>
+<section id="auteur" style="background:#fff">
+  <div class="c auteur">
+    <div class="portrait revele">
+      <img src="/images/samuel-souza.jpg" alt="Samuel Souza, auteur de l'ebook" width="800" height="1000">
+      <div class="signature"><b>Samuel Souza</b><span>Créateur de sites avec l'IA</span></div>
+    </div>
+    <div class="revele">
+      <span class="eyebrow">L'auteur</span>
+      <h2>Pas de diplôme d'informaticien. Pas une ligne de code. 10 millions de FCFA.</h2>
+      <blockquote>« Il y a 3 ans, je ne savais pas faire un site. L'IA a tout changé : ce qui prenait des semaines prend maintenant une heure. »</blockquote>
+      <div class="texte">
+        <p>Je m'appelle Samuel Souza. Depuis bientôt trois ans, je crée des sites avec l'intelligence artificielle pour des restaurants, des boutiques et des entrepreneurs d'Afrique francophone.</p>
+        <p>J'ai écrit ce guide pour te donner exactement ce que j'aurais voulu avoir au début : la méthode, les bons outils, les prompts, et la façon de transformer cette compétence en revenus.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RÉALISATIONS (s'affiche dès que tu ajoutes images/site1.jpg…) ============ -->
+<style>
+.galerie{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+.galerie figure{margin:0;background:#fff;border:1px solid var(--ligne);border-radius:20px;overflow:hidden}
+.galerie img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.galerie figcaption{padding:14px 18px;font-weight:600}
+@media (max-width:760px){.galerie{grid-template-columns:1fr}}
+</style>
+<section id="realisations" hidden>
+  <div class="c">
+    <span class="eyebrow">Réalisations</span>
+    <h2>Des vrais sites, faits avec cette méthode.</h2>
+    <div class="galerie">
+      <figure><img src="/images/site1.jpg" alt="Site réalisé 1" loading="lazy"><figcaption>Nom du client 1</figcaption></figure>
+      <figure><img src="/images/site2.jpg" alt="Site réalisé 2" loading="lazy"><figcaption>Nom du client 2</figcaption></figure>
+      <figure><img src="/images/site3.jpg" alt="Site réalisé 3" loading="lazy"><figcaption>Nom du client 3</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!--
+  AVIS CLIENTS : uniquement de VRAIS avis, avec l'accord des personnes.
+  Enlève les signes de commentaire autour de ce bloc quand tu en as 3.
+<section style="background:#fff"><div class="c">
+  <span class="eyebrow">Ils l'ont fait</span><h2>Ce que disent les lecteurs</h2>
+  <div class="comparatif">
+    <div class="option"><p>« Texte de l'avis »</p><h3>Prénom, ville</h3></div>
+    <div class="option"><p>« Texte de l'avis »</p><h3>Prénom, ville</h3></div>
+    <div class="option"><p>« Texte de l'avis »</p><h3>Prénom, ville</h3></div>
+  </div>
+</div></section>
+-->
+
+<!-- ============ COMMANDER ============ -->
+<style>
+.commande{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,64px);align-items:center}
+.inclus{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:14px}
+.inclus li{display:flex;gap:14px;align-items:flex-start;font-size:17px}
+.inclus li svg{width:26px;height:26px;flex:none}
+.inclus small{display:block;color:#9AA4C0;font-size:14px}
+.formulaire{background:#fff;color:var(--encre);border-radius:28px;padding:clamp(22px,3.5vw,36px);box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.formulaire h3{font-size:28px}
+.recap{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--sable);border-radius:16px;padding:16px 18px;margin:18px 0 20px}
+.recap .p{font:700 30px var(--titre);white-space:nowrap}
+.recap .barre{font-size:15px;margin-left:6px}
+.remise{background:var(--vert);color:#fff;font-size:13px;font-weight:700;border-radius:999px;padding:4px 10px;white-space:nowrap}
+.champs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.champ{display:grid;gap:6px}
+.champ.large{grid-column:1/-1}
+.champ label{font-size:14px;font-weight:600}
+.champ input{height:52px;border-radius:12px;border:1.5px solid #D8D4C9;padding:0 14px;font:16px var(--texte);color:var(--encre);background:#fff;transition:border-color .2s,box-shadow .2s}
+.champ input:focus{outline:none;border-color:var(--safran);box-shadow:0 0 0 4px rgba(255,180,35,.25)}
+.champ input:user-invalid{border-color:var(--rouge)}
+.formulaire .btn{width:100%;margin-top:20px;font-size:19px;min-height:60px}
+.formulaire .btn[disabled]{opacity:.7;cursor:wait}
+.moyens{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:16px}
+.moyens span{font-size:12px;font-weight:600;color:var(--gris);background:var(--sable);border-radius:8px;padding:5px 9px}
+.secu{display:flex;justify-content:center;align-items:center;gap:8px;font-size:13px;color:var(--gris);margin-top:12px;text-align:center}
+@media (max-width:900px){.commande{grid-template-columns:1fr}}
+@media (max-width:480px){.champs{grid-template-columns:1fr}.recap{flex-wrap:wrap}}
+</style>
+<section class="sombre" id="commander">
+  <div class="c commande">
+    <div>
+      <span class="eyebrow">Commande</span>
+      <h2>Ton site en ligne cette semaine. Ça commence ici.</h2>
+      <ul class="inclus">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#FFB423" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg><span>L'ebook complet en PDF<small>7 chapitres, lisible sur téléphone</small></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#FFB423" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg><span>25 prompts prêts à copier<small>Pour chaque nouveau site, toi ou tes clients</small></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#FFB423" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg><span>La checklist de mise en ligne<small>Rien d'oublié le jour J</small></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#FFB423" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L19 7"/></svg><span>Le groupe WhatsApp des acheteurs<small>Pose tes questions, montre ton site</small></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#FFB423" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg><span>La garantie « site en ligne »<small>Pas en ligne en 7 jours ? Je t'aide personnellement.</small></span></li>
+      </ul>
+    </div>
+
+    <form class="formulaire" id="form-commande" action="/payer" method="post" novalidate>
+      <h3>Reçois l'ebook maintenant</h3>
+      <div class="recap">
+        <span style="font-weight:600">Ebook + bonus</span>
+        <span><span class="p"><span data-prix>2 900</span> F</span><span class="barre" data-prix-barre>15 000</span></span>
+        <span class="remise">-80 %</span>
+      </div>
+      <div class="champs">
+        <div class="champ"><label for="prenom">Prénom</label><input id="prenom" name="prenom" autocomplete="given-name" required maxlength="60"></div>
+        <div class="champ"><label for="nom">Nom</label><input id="nom" name="nom" autocomplete="family-name" required maxlength="60"></div>
+        <div class="champ large"><label for="email">Email (pour ton reçu)</label><input id="email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="120"></div>
+        <div class="champ large"><label for="telephone">Numéro WhatsApp <span style="font-weight:400;color:var(--gris-2)">(facultatif, pour le groupe)</span></label><input id="telephone" name="telephone" type="tel" autocomplete="tel" inputmode="tel" placeholder="229 97 00 00 00" maxlength="20"></div>
+      </div>
+      <p id="form-erreur" role="alert" style="color:var(--rouge);font-size:14px;margin-top:12px" hidden></p>
+      <button class="btn" type="submit" id="btn-payer"><span>Payer <span data-prix>2 900</span> FCFA et télécharger</span></button>
+      <div class="moyens" aria-label="Moyens de paiement"><span>MTN MoMo</span><span>Moov Money</span><span>Orange Money</span><span>Wave</span><span>Visa / Mastercard</span></div>
+      <p class="secu"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4A5470" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Paiement sécurisé par FedaPay. Tu valides avec ton code Mobile Money.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ GARANTIE + FAQ ============ -->
+<style>
+.garantie{display:flex;gap:28px;align-items:center;background:#fff;border:2px dashed var(--safran);border-radius:28px;padding:clamp(22px,4vw,36px)}
+.garantie svg{width:72px;height:72px;flex:none}
+.faq{max-width:820px;margin:44px auto 0}
+.faq details{background:#fff;border:1px solid var(--ligne);border-radius:18px;margin-bottom:12px}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:20px 24px;font-weight:700;font-size:17px;min-height:64px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:700 24px var(--titre);color:var(--safran-fonce);transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 24px 20px;color:var(--gris)}
+@media (max-width:600px){.garantie{flex-direction:column;text-align:center}}
+</style>
+<section id="faq">
+  <div class="c">
+    <div class="garantie revele">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#B86E00" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+      <div><h3 style="font-size:26px">Ma garantie « site en ligne »</h3><p style="color:var(--gris);margin-top:8px;font-size:17px">Si tu suis la méthode et que ton site n'est pas en ligne en 7 jours, je t'aide personnellement sur WhatsApp jusqu'à ce qu'il le soit.</p></div>
+    </div>
+    <h2 style="text-align:center;margin-top:clamp(64px,8vw,100px)">Tes questions</h2>
+    <div class="faq">
+      <details><summary>Je suis nul en informatique. C'est vraiment pour moi ?</summary><p>Oui. Si tu sais utiliser WhatsApp et Facebook, tu sais suivre cette méthode. Tout est expliqué étape par étape, sans jargon.</p></details>
+      <details><summary>Je peux le faire uniquement avec mon téléphone ?</summary><p>Oui, même si un ordinateur est plus confortable. Les outils présentés fonctionnent sur téléphone.</p></details>
+      <details><summary>Y a-t-il d'autres frais ?</summary><p>L'ebook coûte <span data-prix>2 900</span> FCFA. Pour mettre ton propre site en ligne, tu paieras un nom de domaine et un hébergement : l'ebook t'explique comment payer le moins possible.</p></details>
+      <details><summary>Comment je reçois l'ebook ?</summary><p>Juste après le paiement, tu arrives sur une page avec ton bouton de téléchargement. Le PDF est à toi immédiatement.</p></details>
+      <details><summary>Comment je paie ?</summary><p>Par Mobile Money ou carte bancaire, sur la page sécurisée de FedaPay. Tu valides avec ton code secret sur ton téléphone. Aucun compte à créer.</p></details>
+      <details><summary>J'ai payé mais je n'ai rien reçu, je fais comment ?</summary><p>Écris-nous sur WhatsApp avec ton numéro de commande : on vérifie et on t'envoie ton lien tout de suite.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APPEL FINAL ============ -->
+<style>
+.final{text-align:center}
+.final h2{font-size:clamp(36px,5.5vw,64px);max-width:860px;margin:0 auto}
+.final .btn{margin-top:32px}
+</style>
+<section class="sombre final">
+  <div class="c">
+    <h2>Dans une heure, tu pourrais avoir ton site.</h2>
+    <p class="lead" style="margin:18px auto 0">Ou continuer à envoyer les mêmes photos sur WhatsApp. À toi de choisir.</p>
+    <a class="btn" href="#commander"><span>Obtenir l'ebook à <span data-prix>2 900</span> FCFA</span></a>
+  </div>
+</section>
+</main>
+
+<!-- ============ PIED DE PAGE + ÉLÉMENTS FIXES ============ -->
+<style>
+.pied{background:#08112B;color:#9AA4C0;font-size:14px;padding:36px 0 120px}
+.pied .c{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.pied a{color:#DDE2EF}
+.collant{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none;align-items:center;justify-content:space-between;gap:12px;background:var(--nuit);color:#fff;border:1px solid var(--nuit-3);border-radius:20px;padding:10px 10px 10px 18px;box-shadow:0 20px 40px -14px rgba(0,0,0,.6);transform:translateY(140%);transition:transform .35s}
+.collant.on{transform:none}
+.collant b{font:700 22px var(--titre);color:var(--safran)}
+.collant .barre{font-size:13px;margin-left:6px}
+.collant .btn{min-height:48px;font-size:16px;padding:0 18px;box-shadow:none}
+.wa{position:fixed;right:18px;bottom:18px;z-index:61;width:60px;height:60px;border-radius:50%;background:var(--vert-wa);display:grid;place-items:center;box-shadow:0 14px 30px -8px rgba(0,0,0,.45);transition:transform .2s}
+.wa:hover{transform:scale(1.06)}
+@media (max-width:860px){.collant{display:flex}.wa{bottom:96px}}
+</style>
+<footer class="pied">
+  <div class="c">
+    <span>© <span id="annee">2026</span> Studio 1H · Samuel Souza</span>
+    <span>Contact : <a href="#" data-wa="Bonjour, j'ai une question sur l'ebook">WhatsApp</a></span>
+  </div>
+</footer>
+
+<div class="collant" id="collant">
+  <span><b><span data-prix>2 900</span> F</b><span class="barre" data-prix-barre>15 000</span></span>
+  <a class="btn" href="#commander">Obtenir l'ebook</a>
+</div>
+<a class="wa" href="#" data-wa="Bonjour, j'ai une question sur l'ebook" aria-label="Nous écrire sur WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.4.7-2 1-2.3.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.4.2.5.3.1.2.1.7-.1 1.2z"/></svg>
+</a>
+
+<script>
+/* =====================================================================
+   RÉGLAGES DU SITE : modifie seulement ce bloc.
+   Le prix doit être le même que dans prive/config.php.
+   ===================================================================== */
+var REGLAGES = {
+  prix: 2900,
+  prixBarre: 15000,
+  finPromo: '2026-12-20T23:59:00',   // fin du prix de lancement (heure locale du visiteur)
+  whatsapp: '22900000000',           // ton numéro avec indicatif, sans + ni espaces
+  metaPixelId: '',                   // identifiant du Pixel Meta (Facebook), laisse vide si tu n'en as pas
+  tiktokPixelId: ''                  // identifiant du Pixel TikTok, laisse vide si tu n'en as pas
+};
+
+{
+  const fmt = n => n.toLocaleString('fr-FR').replace(/ | /g, ' ');
+  const $ = s => document.querySelector(s);
+
+  /* Prix partout */
+  document.querySelectorAll('[data-prix]').forEach(e => { e.textContent = fmt(REGLAGES.prix); });
+  document.querySelectorAll('[data-prix-barre]').forEach(e => { e.textContent = fmt(REGLAGES.prixBarre); });
+
+  /* Liens WhatsApp */
+  document.querySelectorAll('[data-wa]').forEach(a => {
+    a.href = 'https://wa.me/' + REGLAGES.whatsapp + '?text=' + encodeURIComponent(a.dataset.wa);
+    a.target = '_blank'; a.rel = 'noopener';
+  });
+
+  /* Compte à rebours */
+  const fin = new Date(REGLAGES.finPromo);
+  const bandeau = $('#rebours');
+  const deux = n => String(n).padStart(2, '0');
+  const majRebours = () => {
+    const reste = fin - new Date();
+    if (!(reste > 0)) { bandeau.hidden = true; return false; }
+    bandeau.hidden = false;
+    const s = Math.floor(reste / 1000);
+    $('#cj').textContent = deux(Math.floor(s / 86400));
+    $('#ch').textContent = deux(Math.floor(s % 86400 / 3600));
+    $('#cm').textContent = deux(Math.floor(s % 3600 / 60));
+    $('#cs').textContent = deux(s % 60);
+    return true;
+  };
+  if (majRebours()) { setInterval(majRebours, 1000); }
+
+  /* Démo interactive */
+  const modeles = {
+    resto:   { cta: 'Voir le menu', c1: '#D9481F', c2: '#FFB423', motif: 'radial-gradient(circle at 45% 45%,#F7D77A 0 26%,#E8A33A 27% 44%,#7A3B1C 45% 56%,#4E8B3A 57% 68%,#FFF1DC 69%)', slogan: 'Le vrai goût de chez nous', titre: 'Nos plats', produits: [['Garba', '1 500 F'], ['Alloco poisson', '2 000 F']], cmd: '« 3 garba pour midi svp »', pay: '4 500 F' },
+    mode:    { cta: 'Voir la collection', c1: '#6C3BD1', c2: '#E5484D', motif: 'repeating-linear-gradient(45deg,#FFB423 0 12px,#1FA855 12px 24px,#fff 24px 30px)', slogan: 'Le wax qui te ressemble', titre: 'Nouvelle collection', produits: [['Robe Ama', '12 000 F'], ['Ensemble Koffi', '18 000 F']], cmd: '« La robe Ama en taille M ? »', pay: '12 000 F' },
+    beaute:  { cta: 'Réserver', c1: '#B0306A', c2: '#F28DB2', motif: 'radial-gradient(circle at 50% 50%,#fff 0 18%,#F7C6DA 19% 40%,#B0306A 41% 46%,#FCE4EE 47%)', slogan: 'Sublime ta beauté', titre: 'Nos prestations', produits: [['Tresses', '8 000 F'], ['Manucure', '5 000 F']], cmd: '« Dispo samedi pour des tresses ? »', pay: '8 000 F' },
+    service: { cta: 'Demander un devis', c1: '#0F766E', c2: '#22B8A7', motif: 'repeating-linear-gradient(-45deg,#0F766E 0 10px,#5EEAD4 10px 20px)', slogan: 'Votre expert de confiance', titre: 'Nos services', produits: [['Dépannage', '10 000 F'], ['Installation', '25 000 F']], cmd: '« Vous passez aujourd’hui ? »', pay: '25 000 F' }
+  };
+  const ecran = $('#ecran'), site = $('#site'), chrono = $('#chrono');
+  const bCmd = $('#b-cmd'), bPay = $('#b-pay');
+  let animEnCours = null;
+
+  const dessinerSite = (nom, type) => {
+    const m = modeles[type] || modeles.resto;
+    site.style.setProperty('--c1', m.c1);
+    site.style.setProperty('--c2', m.c2);
+    site.style.setProperty('--motif', m.motif);
+    $('#site-nom').textContent = nom || 'Mon business';
+    $('#site-slogan').textContent = m.slogan;
+    $('#site-titre').textContent = m.titre;
+    $('#site-cta').textContent = m.cta;
+    const zone = $('#site-produits');
+    zone.textContent = '';
+    m.produits.forEach(([n, p]) => {
+      const d = document.createElement('div'); d.className = 'produit';
+      const i = document.createElement('i'); const s = document.createElement('span'); const e = document.createElement('em');
+      s.textContent = n; e.textContent = p; d.append(i, s, e); zone.append(d);
+    });
+    $('#b-cmd-txt').textContent = m.cmd;
+    $('#b-pay-txt').textContent = 'Mobile Money · ' + m.pay;
+  };
+
+  const lancerDemo = () => {
+    const nom = $('#demo-nom').value.trim().slice(0, 22);
+    const type = $('#demo-type').value;
+    if (animEnCours) { clearInterval(animEnCours); }
+    bCmd.classList.remove('on'); bPay.classList.remove('on');
+    ecran.classList.add('charge'); site.style.opacity = '0';
+    const cible = 47 * 60 + Math.floor(Math.random() * 600); // entre 47 et 57 minutes
+    const debut = performance.now(), duree = 1600;
+    animEnCours = setInterval(() => {
+      const t = Math.min(1, (performance.now() - debut) / duree);
+      const sec = Math.floor(cible * (1 - Math.pow(1 - t, 3)));
+      chrono.textContent = deux(Math.floor(sec / 60)) + ':' + deux(sec % 60);
+      if (t >= 1) {
+        clearInterval(animEnCours); animEnCours = null;
+        dessinerSite(nom, type);
+        ecran.classList.remove('charge'); site.style.opacity = '1';
+        setTimeout(() => bCmd.classList.add('on'), 500);
+        setTimeout(() => bPay.classList.add('on'), 1400);
+      }
+    }, 40);
+  };
+  $('#demo-form').addEventListener('submit', e => { e.preventDefault(); lancerDemo(); });
+  $('#demo-type').addEventListener('change', lancerDemo);
+  dessinerSite('Chez Awa', 'resto');
+  setTimeout(() => bCmd.classList.add('on'), 900);
+  setTimeout(() => bPay.classList.add('on'), 1800);
+
+  /* Simulateur */
+  let prixSite = 150000;
+  const majSimu = () => {
+    const nb = +$('#nb').value, ent = +$('#ent').value;
+    const vSites = nb * prixSite, vEnt = ent * 20000, total = vSites + vEnt;
+    $('#nb-out').textContent = nb; $('#ent-out').textContent = ent;
+    $('#total').textContent = fmt(total) + ' F';
+    $('#val-sites').textContent = fmt(vSites) + ' F';
+    $('#val-ent').textContent = fmt(vEnt) + ' F';
+    const max = Math.max(vSites, vEnt, 1);
+    $('#bar-sites').style.width = (vSites / max * 100) + '%';
+    $('#bar-ent').style.width = Math.max(2, vEnt / max * 100) + '%';
+  };
+  document.querySelectorAll('#segm button').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('#segm button').forEach(x => x.setAttribute('aria-pressed', 'false'));
+    b.setAttribute('aria-pressed', 'true'); prixSite = +b.dataset.prixSite; majSimu();
+  }));
+  $('#nb').addEventListener('input', majSimu); $('#ent').addEventListener('input', majSimu);
+  majSimu();
+
+  /* Apparitions au défilement */
+  const cibles = document.querySelectorAll('.revele, #frise');
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vu'); obs.unobserve(e.target); } }), { threshold: .15 });
+    cibles.forEach(c => obs.observe(c));
+  } else { cibles.forEach(c => c.classList.add('vu')); }
+
+  /* Barre d'achat mobile : visible après le héros, cachée sur le formulaire */
+  const collant = $('#collant'), heros = document.querySelector('.heros'), commande = $('#commander');
+  let horsHeros = false, surCommande = false;
+  const majCollant = () => collant.classList.toggle('on', horsHeros && !surCommande);
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([e]) => { horsHeros = !e.isIntersecting; majCollant(); }).observe(heros);
+    new IntersectionObserver(([e]) => { surCommande = e.isIntersecting; majCollant(); }, { threshold: .2 }).observe(commande);
+  }
+
+  /* Réalisations : la section s'affiche dès qu'une image existe */
+  const imgs = document.querySelectorAll('#realisations img');
+  let ok = 0;
+  imgs.forEach(img => {
+    const fig = img.closest('figure');
+    const pret = () => { ok++; $('#realisations').hidden = false; };
+    img.addEventListener('load', pret); img.addEventListener('error', () => fig.remove());
+    if (img.complete && img.naturalWidth) { pret(); }
+  });
+
+  /* Formulaire de commande */
+  const form = $('#form-commande'), erreur = $('#form-erreur'), btn = $('#btn-payer');
+  form.addEventListener('submit', e => {
+    const p = form.prenom.value.trim(), n = form.nom.value.trim(), m = form.email.value.trim();
+    let msg = '';
+    if (!p || !n) { msg = 'Indique ton prénom et ton nom.'; }
+    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m)) { msg = 'Ton adresse email semble incorrecte.'; }
+    if (msg) { e.preventDefault(); erreur.textContent = msg; erreur.hidden = false; return; }
+    erreur.hidden = true; btn.disabled = true; btn.textContent = 'Connexion au paiement sécurisé…';
+    if (window.fbq) { fbq('track', 'InitiateCheckout', { value: REGLAGES.prix, currency: 'XOF' }); }
+    if (window.ttq) { ttq.track('InitiateCheckout', { value: REGLAGES.prix, currency: 'XOF' }); }
+  });
+  window.addEventListener('pageshow', () => { btn.disabled = false; btn.textContent = 'Payer ' + fmt(REGLAGES.prix) + ' FCFA et télécharger'; });
+
+  $('#annee').textContent = new Date().getFullYear();
+
+  /* Pixels publicitaires (chargés seulement si un identifiant est renseigné) */
+  if (/^\d{6,20}$/.test(REGLAGES.metaPixelId)) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', REGLAGES.metaPixelId); fbq('track', 'PageView'); fbq('track', 'ViewContent', { value: REGLAGES.prix, currency: 'XOF' });
+  }
+  if (/^[A-Z0-9]{10,30}$/.test(REGLAGES.tiktokPixelId)) {
+    !function(w,d,t){w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie"];ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.load=function(e){var n="https://analytics.tiktok.com/i18n/pixel/events.js";ttq._i=ttq._i||{};ttq._i[e]=[];ttq._u=n;var o=d.createElement("script");o.type="text/javascript";o.async=!0;o.src=n+"?sdkid="+e+"&lib="+t;var a=d.getElementsByTagName("script")[0];a.parentNode.insertBefore(o,a)};ttq.load(REGLAGES.tiktokPixelId);ttq.page()}(window,document,'ttq');
+    ttq.track('ViewContent', { value: REGLAGES.prix, currency: 'XOF' });
+  }
+}
+</script>
+</body>
+</html>

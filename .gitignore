@@ -1,0 +1,5 @@
+node_modules/
+.vercel/
+.env*
+private/*.pdf
+.DS_Store
