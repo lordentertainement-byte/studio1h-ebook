@@ -26,12 +26,7 @@ function appeler(handler, { method = 'GET', query = {}, body } = {}) {
 faux.listen(0, async () => {
   process.env.FEDAPAY_API_BASE = 'http://127.0.0.1:' + faux.address().port + '/v1';
   process.env.FEDAPAY_SECRET_KEY = 'sk_test_faux';
-  process.env.GMAIL_USER = 'studio1h@test.com';
-  process.env.GMAIL_APP_PASSWORD = 'abcd efgh ijkl mnop';
-  process.env.WEBHOOK_TOKEN = 'jeton-de-test-123';
-  const envoyes = [];
-  require('../lib/email').definirTransporteurTest({ sendMail: async (m) => { envoyes.push(m); return { messageId: 'id-' + envoyes.length }; } });
-  const webhook = require('../api/webhook');
+
   const payer = require('../api/payer');
   const merci = require('../api/merci');
   const telecharger = require('../api/telecharger');
@@ -66,28 +61,8 @@ faux.listen(0, async () => {
   r = await appeler(merci, { query: { id: '4242' } });
   assert.ok(r.body.includes("n'a pas abouti")); console.log('✓ paiement refusé bien signalé');
 
-  // ---- Webhook : envoi automatique par email ----
-  r = await appeler(webhook, { method: 'POST', query: { cle: 'mauvais-jeton-12' }, body: { name: 'transaction.approved', entity: { id: 4242 } } });
-  assert.strictEqual(r.statusCode, 401); assert.strictEqual(envoyes.length, 0); console.log('✓ webhook sans le bon jeton refusé');
-
-  statutFaux = 'pending';
-  r = await appeler(webhook, { method: 'POST', query: { cle: 'jeton-de-test-123' }, body: { name: 'transaction.approved', entity: { id: 4242 } } });
-  assert.strictEqual(envoyes.length, 0); console.log("✓ webhook « approuvé » mais transaction non payée chez FedaPay : aucun envoi");
-
-  statutFaux = 'approved';
-  r = await appeler(webhook, { method: 'POST', query: { cle: 'jeton-de-test-123' }, body: { name: 'transaction.approved', entity: { id: 4242 } } });
-  assert.strictEqual(r.statusCode, 200); assert.strictEqual(envoyes.length, 1);
-  const m = envoyes[0];
-  assert.strictEqual(m.to, 'awa@test.com'); assert.strictEqual(m.replyTo, '1haveciabook@gmail.com');
-  assert.ok(m.attachments[0].content.subarray(0, 5).toString() === '%PDF-');
-  assert.ok(m.html.includes('https://studio1h-ebook.vercel.app/telecharger?id=4242'));
-  console.log('✓ ebook envoyé par email à', m.to, '(PDF joint, ' + m.attachments[0].content.length + ' octets, réponse vers', m.replyTo + ')');
-
-  r = await appeler(webhook, { method: 'POST', query: { cle: 'jeton-de-test-123' }, body: { name: 'transaction.created', entity: { id: 4242 } } });
-  assert.strictEqual(envoyes.length, 1); console.log('✓ autres événements ignorés');
-
   r = await appeler(merci, { query: { id: '4242' } });
-  assert.ok(r.body.includes('aussi l&#39;ebook par email') || r.body.includes("aussi l'ebook par email")); assert.ok(!/wa\.me/.test(r.body)); console.log('✓ page de confirmation : mention de l\'email, aucun lien WhatsApp');
+  assert.ok(r.body.includes('ssourleader@gmail.com')); assert.ok(!/wa\.me|1haveciabook/.test(r.body)); console.log('✓ page de confirmation : contact ssourleader@gmail.com, aucun lien WhatsApp');
 
   console.log('Tous les tests passent.');
   faux.close();

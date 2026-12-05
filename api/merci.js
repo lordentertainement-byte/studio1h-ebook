@@ -25,7 +25,6 @@ module.exports = async (req, res) => {
       '<h1>Paiement reçu. Bienvenue !</h1>'
       + '<p>Ton ebook est prêt. Télécharge-le maintenant et garde cette page dans tes favoris : tu peux y revenir pour retélécharger le PDF.</p>'
       + '<a class="btn" href="' + e(lienTelechargement(id)) + '">Télécharger mon ebook (PDF)</a>'
-      + (CFG.emailActif ? '<p>Tu reçois aussi l\'ebook par email dans quelques minutes (pense à regarder dans les spams).</p>' : '')
       + '<p class="petit">Numéro de commande : ' + id + '. Une question ? Écris-nous à <a href="' + e(lienContact('Commande ' + id)) + '">' + e(CFG.contact) + '</a> avec ce numéro.</p>',
       pixelsAchat(montant, id));
   }

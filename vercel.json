@@ -29,10 +29,6 @@
     },
     "api/merci.js": {
       "maxDuration": 30
-    },
-    "api/webhook.js": {
-      "includeFiles": "private/**",
-      "maxDuration": 60
     }
   },
   "headers": [

@@ -8,8 +8,5 @@
   },
   "scripts": {
     "test": "node scripts/test-local.js"
-  },
-  "dependencies": {
-    "nodemailer": "^6.9.16"
   }
 }
