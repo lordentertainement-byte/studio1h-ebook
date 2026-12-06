@@ -155,7 +155,7 @@ section{padding:clamp(64px,9vw,120px) 0}
 <div class="heros sombre">
   <div class="c">
     <div>
-      <span class="pastille"><i></i>Kit Business 1H · prix de lancement -80 %</span>
+      <span class="pastille"><i></i>Kit Business 1H · <span data-promo-txt>prix de lancement -80 %</span></span>
       <h1>Crée des sites pro en <em>1&nbsp;heure</em> avec l'IA.</h1>
       <p class="lead">Pour ton propre business, ou pour les vendre à des clients et en faire une source de revenus. Sans coder. Le kit complet qui m'a permis de bâtir une activité de plus de 10 millions de FCFA en créant des sites avec l'IA.</p>
       <div class="ctas">
@@ -538,7 +538,7 @@ input[type=range]{width:100%;accent-color:var(--safran);height:32px}
       <div class="recap">
         <span style="font-weight:600">Kit Business 1H</span>
         <span><span class="p"><span data-prix>2 900</span> F</span><span class="barre" data-prix-barre>15 000</span></span>
-        <span class="remise">-80 %</span>
+        <span class="remise" data-remise>-80 %</span>
       </div>
       <div class="champs">
         <div class="champ"><label for="prenom">Prénom</label><input id="prenom" name="prenom" autocomplete="given-name" required maxlength="60"></div>
@@ -631,9 +631,10 @@ input[type=range]{width:100%;accent-color:var(--safran);height:32px}
    Le prix doit être le même que dans prive/config.php.
    ===================================================================== */
 var REGLAGES = {
-  prix: 2900,
+  prix: 2900,                        // prix de lancement
+  prixApres: 4900,                   // prix après la promo (doit être le même que PRIX_APRES côté serveur)
   prixBarre: 15000,
-  finPromo: '2026-12-20T23:59:00',   // fin du prix de lancement (heure locale du visiteur)
+  finPromo: '2026-12-20T23:59:00+01:00', // fin du prix de lancement (heure de Cotonou/Lagos)
   contactEmail: 'ssourleader@gmail.com', // adresse de contact affichée sur le site
   metaPixelId: '',                   // identifiant du Pixel Meta (Facebook), laisse vide si tu n'en as pas
   tiktokPixelId: ''                  // identifiant du Pixel TikTok, laisse vide si tu n'en as pas
@@ -643,7 +644,13 @@ var REGLAGES = {
   const fmt = n => n.toLocaleString('fr-FR').replace(/ | /g, ' ');
   const $ = s => document.querySelector(s);
 
-  /* Prix partout */
+  /* Prix partout : après la fin de la promo, le prix normal s'affiche */
+  const promoFinie = new Date() >= new Date(REGLAGES.finPromo);
+  if (promoFinie) {
+    REGLAGES.prix = REGLAGES.prixApres;
+    document.querySelectorAll('[data-promo-txt]').forEach(e => { e.textContent = 'méthode complète + script clients'; });
+    document.querySelectorAll('[data-remise]').forEach(e => { e.textContent = '-' + Math.round(100 - REGLAGES.prixApres * 100 / REGLAGES.prixBarre) + ' %'; });
+  }
   document.querySelectorAll('[data-prix]').forEach(e => { e.textContent = fmt(REGLAGES.prix); });
   document.querySelectorAll('[data-prix-barre]').forEach(e => { e.textContent = fmt(REGLAGES.prixBarre); });
 

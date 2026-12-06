@@ -3,7 +3,7 @@
  * Étape 1 du paiement : crée la transaction chez FedaPay
  * puis envoie le client sur la page de paiement sécurisée FedaPay.
  */
-const { CFG, fedapay, transaction, e, lienContact, page } = require('../lib/outils');
+const { CFG, prixActuel, fedapay, transaction, e, lienContact, page } = require('../lib/outils');
 
 module.exports = async (req, res) => {
   if (req.method !== 'POST') {
@@ -26,7 +26,7 @@ module.exports = async (req, res) => {
   const hote = req.headers['x-forwarded-host'] || req.headers.host;
   const creation = await fedapay('POST', '/transactions', {
     description: CFG.description,
-    amount: CFG.prix,
+    amount: prixActuel(),
     currency: { iso: 'XOF' },
     callback_url: 'https://' + hote + '/merci',
     customer: { firstname: prenom, lastname: nom, email },
