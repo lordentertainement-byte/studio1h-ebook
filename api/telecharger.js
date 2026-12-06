@@ -22,7 +22,7 @@ module.exports = async (req, res) => {
   } catch (err) {
     console.error('Lecture de l’ebook impossible :', err.message);
     return page(res, 500, 'Fichier momentanément indisponible',
-      "<h1>Petit souci de notre côté</h1><p>Ton paiement est bien enregistré. Écris-nous par email avec ton numéro de commande (" + e(id) + ") et on t'envoie l'ebook tout de suite.</p>"
+      "<h1>Petit souci de notre côté</h1><p>Ton paiement est bien enregistré. Écris-nous par email avec ton numéro de commande (" + e(id) + ") et on t'envoie ton kit tout de suite.</p>"
       + '<a class="btn second" href="' + e(lienContact('Commande ' + id + ' : téléchargement impossible')) + '">Nous écrire : ' + e(CFG.contact) + '</a>');
   }
 

@@ -23,8 +23,8 @@ module.exports = async (req, res) => {
     console.log('Vente approuvée', id, montant);
     return page(res, 200, 'Merci pour ton achat',
       '<h1>Paiement reçu. Bienvenue !</h1>'
-      + '<p>Ton ebook est prêt. Télécharge-le maintenant et garde cette page dans tes favoris : tu peux y revenir pour retélécharger le PDF.</p>'
-      + '<a class="btn" href="' + e(lienTelechargement(id)) + '">Télécharger mon ebook (PDF)</a>'
+      + '<p>Ton Kit Business 1H est prêt. Télécharge-le maintenant et garde cette page dans tes favoris : tu peux y revenir pour retélécharger le PDF.</p>'
+      + '<a class="btn" href="' + e(lienTelechargement(id)) + '">Télécharger mon kit (PDF)</a>'
       + '<p class="petit">Numéro de commande : ' + id + '. Une question ? Écris-nous à <a href="' + e(lienContact('Commande ' + id)) + '">' + e(CFG.contact) + '</a> avec ce numéro.</p>',
       pixelsAchat(montant, id));
   }
@@ -33,7 +33,7 @@ module.exports = async (req, res) => {
     return page(res, 200, 'Vérification en cours',
       '<h1>On vérifie ton paiement…</h1><p>La vérification avec FedaPay n\'a pas répondu. Attends quelques secondes puis actualise. Ton paiement n\'est pas perdu.</p>'
       + '<a class="btn" href="/merci?id=' + id + '">Actualiser</a>'
-      + contact('Commande ' + id + " : paiement effectué, ebook non reçu")
+      + contact('Commande ' + id + " : paiement effectué, kit non reçu")
       + '<p class="petit">Numéro de commande : ' + id + '</p>');
   }
 
